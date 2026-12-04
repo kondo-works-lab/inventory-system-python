@@ -1,0 +1,19 @@
+# PC ごとの設定・本番データ（リポジトリに入れない）
+在庫DB.db
+*.db
+*.db-journal
+config.ini
+在庫DB接続.odb
+*.odb
+*.lnk
+
+# 作業メモ（リポジトリに入れない）
+docs/引継ぎ.md
+
+# 出力した CSV
+*.csv
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
