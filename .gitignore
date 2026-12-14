@@ -17,3 +17,4 @@ docs/引継ぎ.md
 .venv/
 __pycache__/
 .pytest_cache/
+CLAUDE.md
